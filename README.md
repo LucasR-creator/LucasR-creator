@@ -1,94 +1,22 @@
-<div align="center">
+# Lucas Rocha da Cruz
 
-# 🟢 SYSTEM • ONLINE
+Desenvolvedor em formação com foco em backend e aplicações web. Construo projetos com Python, FastAPI e SQL, integrando interfaces em HTML, CSS e JavaScript.
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&center=true&vCenter=true&width=500&lines=SYSTEM+BOOTING...;Carregando+modulos...;Bem-vindo+ao+meu+perfil!" />
+## Projetos em destaque
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Developer+Core&fontSize=45&fontColor=ffffff" width="100%" />
+| Projeto | Descrição | Tecnologias |
+| --- | --- | --- |
+| [Átrio ERP](https://github.com/LucasR-creator/-trio-ERP) | Sistema de gestão com produtos, estoque, vendas e autenticação. [Demonstração](https://lucasr-creator.github.io/-trio-ERP/) | Python, FastAPI, SQLAlchemy, SQLite, JavaScript |
+| [EvolveFit](https://github.com/LucasR-creator/evolvefit) | Aplicativo Android para planejar treinos e acompanhar cargas e evolução. | Android |
 
-</div>
+## Tecnologias
 
----
+- Backend e dados · Python, FastAPI, SQL, PostgreSQL, SQLAlchemy
+- Web · HTML, CSS, JavaScript
+- Ferramentas · Git, GitHub, Linux, Docker
 
-## 💻 Terminal
+## Objetivo
 
-```bash
-╔══════════════════════════╗
-║   DEVELOPER CORE v1.0    ║
-╚══════════════════════════╝
+Busco oportunidades como desenvolvedor júnior. Estudo por meio de projetos, testes e documentação e uso IA como apoio ao desenvolvimento.
 
-Carregando modulos...
-████████████████████ 100%
-
-✔ Desenvolvedor carregado
-✔ Criatividade ativada
-✔ Projetos carregados
-✔ GitHub conectado
-
-STATUS: ONLINE 🚀
-```
-
-## 👨‍💻 Sobre mim
-
-```js
-const developer = {
-  nome: "SEU NOME",
-  cargo: "Desenvolvedor",
-  local: "SUA CIDADE 🌎",
-  foco: ["Front-end", "Back-end", "Cloud"],
-  estudando: ["Arquitetura de Software", "IA"],
-};
-```
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,docker,linux" />
-</p>
-
-## 🚀 Missão atual
-
-```text
-Inicializando objetivos...
-
-Front-end       ████████████████░░░░
-Back-end        ██████████████░░░░░░
-Cloud           ████████░░░░░░░░░░░░
-Open Source     ██████████░░░░░░░░░░
-
-Status: nunca parar de aprender 🚀
-```
-
-## ⚡ Console do dev
-
-```bash
-$ whoami
-SEU NOME
-
-$ profissao
-Desenvolvedor
-
-$ editor
-Visual Studio Code
-
-$ linguagem_favorita
-JavaScript
-```
-
-## 🛠️ Skills
-
-| Área | Tecnologias |
-|---|---|
-| Front-end | React · HTML · CSS · JavaScript · TypeScript |
-| Back-end | Node.js · Express · Python |
-| Banco de dados | PostgreSQL · MySQL · MongoDB |
-| DevOps | Docker · Linux · GitHub Actions |
-| Design | Figma · UI/UX |
-
-## 📊 GitHub Analytics
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=SEU_USUARIO&theme=tokyonight" />
-</div>
-
-## 📈 Gráfico de contribuições
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=SEU_USUARIO&theme=tokyo-night" width="100%" />
+[Veja meus repositórios](https://github.com/LucasR-creator?tab=repositories)
