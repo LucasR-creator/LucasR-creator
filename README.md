@@ -6,7 +6,7 @@ Desenvolvedor em formação com foco em backend e aplicações web. Construo pro
 
 | Projeto | Descrição | Tecnologias |
 | --- | --- | --- |
-| [Átrio ERP](https://github.com/LucasR-creator/-trio-ERP) | Sistema de gestão com produtos, estoque, vendas e autenticação. [Demonstração](https://lucasr-creator.github.io/-trio-ERP/) | Python, FastAPI, SQLAlchemy, SQLite, JavaScript |
+| [Átrio ERP](https://github.com/LucasR-creator/atrio-erp) | Sistema de gestão com produtos, estoque, vendas e autenticação. [Demonstração](https://lucasr-creator.github.io/atrio-erp/) | Python, FastAPI, SQLAlchemy, SQLite, JavaScript |
 | [EvolveFit](https://github.com/LucasR-creator/evolvefit) | Aplicativo Android para planejar treinos e acompanhar cargas e evolução. | Android |
 
 ## Tecnologias
