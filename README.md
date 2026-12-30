@@ -1,22 +1,33 @@
 # Lucas Rocha da Cruz
 
-Desenvolvedor em formação com foco em backend e aplicações web. Construo projetos com Python, FastAPI e SQL, integrando interfaces em HTML, CSS e JavaScript.
+Desenvolvedor Backend Python Júnior em formação, com foco em APIs REST, bancos de dados e aplicações web. Estudante de Análise e Desenvolvimento de Sistemas.
 
 ## Projetos em destaque
 
-| Projeto | Descrição | Tecnologias |
-| --- | --- | --- |
-| [Átrio ERP](https://github.com/LucasR-creator/atrio-erp) | Sistema de gestão com produtos, estoque, vendas e autenticação. [Demonstração](https://lucasr-creator.github.io/atrio-erp/) | Python, FastAPI, SQLAlchemy, SQLite, JavaScript |
-| [EvolveFit](https://github.com/LucasR-creator/evolvefit) | Aplicativo Android para planejar treinos e acompanhar cargas e evolução. | Android |
+### [Átrio ERP](https://github.com/LucasR-creator/atrio-erp)
+Sistema web de gestão de produtos, estoque e vendas. Inclui autenticação, isolamento de dados por empresa e baixa atômica de estoque para lidar com vendas simultâneas.
 
-## Tecnologias
+- **Tecnologias:** Python, FastAPI, SQLAlchemy, Pydantic, SQLite e PostgreSQL.
+- **Demonstração:** [Painel estático](https://lucasr-creator.github.io/atrio-erp/).
 
-- Backend e dados · Python, FastAPI, SQL, PostgreSQL, SQLAlchemy
-- Web · HTML, CSS, JavaScript
-- Ferramentas · Git, GitHub, Linux, Docker
+### [Firma](https://github.com/LucasR-creator/Firma)
+Escritório virtual local que coordena agentes de IA via OpenCode para planejar e executar tarefas. Possui interface web e acompanhamento das etapas de trabalho.
 
-## Objetivo
+- **Tecnologias:** Python, HTML, CSS, JavaScript e OpenCode.
+- **Qualidade:** testes automatizados em Python e JavaScript.
 
-Busco oportunidades como desenvolvedor júnior. Estudo por meio de projetos, testes e documentação e uso IA como apoio ao desenvolvimento.
+### [EvolveFit](https://github.com/LucasR-creator/evolvefit)
+Aplicativo Android para planejar treinos e acompanhar cargas e evolução.
 
-[Veja meus repositórios](https://github.com/LucasR-creator?tab=repositories)
+## Competências técnicas
+
+- **Backend:** Python, FastAPI, APIs REST e SQLAlchemy.
+- **Dados:** SQL, PostgreSQL e SQLite.
+- **Web:** HTML, CSS e JavaScript básico.
+- **Ferramentas:** Git, GitHub e Linux.
+
+## Contato
+
+Busco oportunidades como desenvolvedor júnior. Disponibilidade de horário flexível, em qualquer período.
+
+[LinkedIn](https://www.linkedin.com/in/lucas-rocha-da-cruz) · [Todos os repositórios](https://github.com/LucasR-creator?tab=repositories)
