@@ -19,6 +19,12 @@ Escritório virtual local que coordena agentes de IA via OpenCode para planejar 
 ### [EvolveFit](https://github.com/LucasR-creator/evolvefit)
 Aplicativo Android para planejar treinos e acompanhar cargas e evolução.
 
+### [NeoBank](https://github.com/LucasR-creator/neobank)
+Simulador bancário educacional com contas, transferências internas, Pix fictício, cartões e controle financeiro. Inclui interface web, API e testes automatizados; não movimenta dinheiro real.
+
+- **Tecnologias:** Python, FastAPI, SQLAlchemy, SQLite, HTML, CSS e JavaScript.
+- **Qualidade:** testes automatizados e integração contínua configurada.
+
 ## Competências técnicas
 
 - **Backend:** Python, FastAPI, APIs REST e SQLAlchemy.
